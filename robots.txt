@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://manojpatel1708.vercel.app/sitemap.xml
